@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "name": "Kristina",
+      "age": 20,
+      "isMarried": false,
+      "id": "h8DdMqCdBYg"
+    },
+    {
+      "name": "nanck12",
+      "age": "45",
+      "status": "false",
+      "id": "fLBCoJP-xAY"
+    },
+    {
+      "name": "hello12",
+      "age": "50",
+      "status": false,
+      "id": "MaYFEY1Eu3k"
+    },
+    {
+      "name": "ascas",
+      "age": "12",
+      "status": "true",
+      "id": "cSVaKPUm0UI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

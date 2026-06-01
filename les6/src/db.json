@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Malenia",
+      "age": 28,
+      "password": "123265"
+    },
+    {
+      "name": "user1",
+      "age": "12",
+      "password": "123546",
+      "id": "fl6dzbsMIzg"
+    },
+    {
+      "name": "Blade",
+      "age": "200",
+      "password": "dvsvsdv",
+      "id": "cSGw40X9lEk"
+    },
+    {
+      "name": "Sekiro",
+      "age": "42",
+      "password": "123213sdv",
+      "id": "tlOMI7BRsoA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
